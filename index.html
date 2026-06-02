@@ -13,7 +13,6 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Header -->
     <header id="header">
       <div id="logo">
         <span id="logoIcon">🍳</span>
@@ -25,12 +24,11 @@
       <button id="favoritenButton">♡ Favoriten</button>
     </header>
  
-    <!-- Main Content -->
+  
     <main id="mainView">
       <h1 id="mainTitle">Was soll ich heute kochen?</h1>
       <p id="mainSubtitle">Suche nach einem Gericht oder wähle eine Kategorie und finde passende Rezepte.</p>
  
-      <!-- Suchformular -->
       <form action="" id="searchForm">
         <span id="searchIcon">🔍</span>
         <input
@@ -41,10 +39,10 @@
         <button id="submitButton" type="submit">Rezept finden</button>
       </form>
  
-      <!-- Random Button -->
+      
       <button id="randomButton">Random Gericht</button>
  
-      <!-- Kategorie-Chips -->
+      
       <p id="kategorieLabel">Worauf hast du Lust?</p>
       <div id="kategorien">
         <button class="kategorieChip" data-typ="hauptzutat" data-wert="Chicken">🍗 Poulet</button>
@@ -53,19 +51,19 @@
         <button class="kategorieChip" data-typ="ueberrasch">✨ Überrasch mich</button>
       </div>
  
-      <!-- Ergebnis-Bereich -->
+    
       <section id="ergebnisSection">
         <!-- Wird dynamisch befüllt -->
       </section>
  
-      <!-- Leerer Zustand (wird ausgeblendet wenn Ergebnisse da sind) -->
+      <!-- Leerer Zustand  -->
       <div id="leerZustand">
         <div id="leerIcon">🍽️</div>
         <p>Wähle eine Kategorie oder suche nach einem Gericht, um loszulegen.</p>
       </div>
     </main>
  
-    <!-- Favoriten-Ansicht (versteckt) -->
+    <!-- Favoriten-Ansicht  -->
     <main id="favoritenView" class="versteckt">
       <h1>Meine Favoriten</h1>
       <p id="favoritenSubtitel">Deine gespeicherten Rezepte für später</p>
