@@ -56,15 +56,21 @@
         <!-- Wird dynamisch befüllt -->
       </section>
  
-      <!-- Leerer Zustand  -->
-      <div id="leerZustand">
-        <div id="leerIcon">🍽️</div>
-        <p>Wähle eine Kategorie oder suche nach einem Gericht, um loszulegen.</p>
-      </div>
-    </main>
- 
-    <!-- Favoriten-Ansicht  -->
-    <main id="favoritenView" class="versteckt">
+     <!-- Leerer Zustand  -->
+<div id="leerZustand">
+  <dotlottie-wc
+    id="leerAnimation"
+    src="https://lottie.host/93bfacaf-0e62-4ede-bb13-3fac52c96dc9/erDjM83Z1e.lottie"
+    autoplay
+    loop
+  ></dotlottie-wc>
+
+  <p>Wähle eine Kategorie oder suche nach einem Gericht, um loszulegen.</p>
+</div>
+</main>
+
+<!-- Favoriten-Ansicht  -->
+<main id="favoritenView" class="versteckt">
       <h1>Meine Favoriten</h1>
       <p id="favoritenSubtitel">Deine gespeicherten Rezepte für später</p>
       <div id="favoritenGallerie"></div>
@@ -72,7 +78,7 @@
         <div id="leerIcon">💔</div>
         <p>Noch keine Favoriten gespeichert.</p>
       </div>
-    </main>
+</main>
  
     <!-- Modal für Detailansicht -->
     <div id="modalOverlay" class="versteckt">
@@ -88,6 +94,12 @@
       <p>CookMood nutzt Rezeptdaten aus einer öffentlichen Meal API.</p>
     </footer>
  
+
+    <script
+    src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.14/dist/dotlottie-wc.js"
+    type="module"
+    ></script>
+
     <script src="js/script.js" type="module"></script>
   </body>
 </html>

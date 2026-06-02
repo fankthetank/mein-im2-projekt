@@ -329,6 +329,13 @@ body.modalOffen {
   color: var(--primary);
 }
 
+#leerAnimation {
+  width: 120px;
+  height: 120px;
+  display: block;
+  margin: 0 auto 1.2rem;
+}
+
 /* =====================
    SEKTION TITEL
    ===================== */
